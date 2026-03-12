@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Para mi novia💞</title>
+
+<link rel="stylesheet" href="style.css">
+<!--👨‍💻🥰💞💫💋😍⚽🏐⛸️👰‍♀️🤵‍♂️🌟💍😔😭🤣👩‍❤️‍👨📅🗓️⏳🗺️🏕️🏖️🏝️✈️🛥️❤️🙂‍↕️⌚🕛🇨🇴-->
+</head>
+
+<body>
+
+<div class="corazones"></div>
+<div class="nombre-flotante"></div>
+
+<button id="modoBtn">🌙</button>
+
+<!-- LOGIN -->
+
+<div id="login">
+
+<h2>🔒 Página privada para mi novia 💞</h2>
+<p>Ingresa la contraseña mi amor🥰</p>
+
+<input type="password" id="password" placeholder="Contraseña">
+
+<button onclick="verificar()">Entrar</button>
+
+<p id="error"></p>
+
+</div>
+
+
+<!-- CONTENIDO -->
+
+<div id="contenido">
+
+<section class="portada">
+
+<h1>Feliz 3 meses mi amor </h1>
+
+<p>Aunque la distancia nos separe, mi corazón siempre está contigo mi amor💫.</p>
+
+</section>
+
+
+<section>
+
+<h2>Fotos tuyas que amo🥰</h2>
+
+<div class="stories">
+
+<img src="minovia.png" onclick="abrirStory(this.src)">
+<img src="minoviab.png" onclick="abrirStory(this.src)">
+<img src="minva.png" onclick="abrirStory(this.src)">
+<img src="minvab.png" onclick="abrirStory(this.src)">
+
+</div>
+
+</section>
+
+
+<!-- visor tipo story -->
+
+<div id="storyViewer">
+
+<span onclick="cerrarStory()">✖</span>
+
+<img id="storyImg">
+
+</div>
+
+
+<section>
+
+<h2>Tiempo que llevamos juntos mi amor😍⏳</h2>
+
+<div id="contador"></div>
+
+</section>
+
+
+<section>
+
+<h2>Sorpresa</h2>
+
+<button onclick="mensaje()">Haz clic aquí ❤️</button>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
